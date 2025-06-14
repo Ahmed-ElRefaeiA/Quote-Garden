@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- title -->
+        <title>Quote Generator</title>
+        <!-- main file css -->
+        <link rel="stylesheet" href="./Css/main.css">
+        <!-- font-awesome-cdn -->
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+            integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+        <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <!-- head section -->
+        <div class="header">
+            <div class="container">
+                <h1>Quote Garden</h1>
+                <p>Find inspiration, wisdom, and humor in every word</p>
+            </div>
+        </div>
+
+        <!-- head button section -->
+        <div class="quote-button">
+            <div class="container">
+                <button class="category-btn active"
+                    data-category="all">All</button>
+                <button class="category-btn"
+                    data-category="inspiration">Inspiration</button>
+                <button class="category-btn"
+                    data-category="wisdom">Wisdom</button>
+                <button class="category-btn"
+                    data-category="humor">Humor</button>
+                <button class="category-btn"
+                    data-category="success">Success</button>
+            </div>
+        </div>
+
+        <!-- output section -->
+        <div class="main-content">
+            <div class="container fade-in" id="quoteCard">
+                <p class="quote-category" id="quoteCategory">All</p>
+                <p class="quote-text" id="quoteText">The future belongs to those
+                    who believe in the beauty of their dreams.</p>
+                <p class="quote-author" id="quoteAuthor">— Eleanor Roosevelt</p>
+                <div class="actions">
+                    <button class="action-btn" id="twitterShare"
+                        title="Share on twitter">
+                        <i class="fa-brands fa-twitter"></i>
+                    </button>
+                    <button class="action-btn" id="facebookShare"
+                        title="Share on Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </button>
+                    <button class="action-btn" id="copyQuote"
+                        title="Copy to clipboard">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                    <button class="action-btn" id="favoriteQuote"
+                        title="Add to favorites">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                </div>
+            </div>
+            <button class="generate-btn pulse" id="generateBtn">
+                <i class="fas fa-seedling"></i> New Quote
+            </button>
+        </div>
+
+        <!-- favorite quotes section -->
+        <div class="favorites-panel">
+            <div class="container">
+                <h2 class="favorites-header"><i class="fas fa-bookmark"></i>
+                    Favorite Quotes</h2>
+                <div class="favorites-list" id="favoritesList">
+                    <p>No favorite quotes yet. Click the heart icon to add
+                        some!</p>
+                </div>
+            </div>
+        </div>
+        <script src="./Js/home.js"></script>
+    </body>
+</html>

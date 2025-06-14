@@ -1,0 +1,372 @@
+/* Start Global rules */
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e7f4 100%);
+  color: #333;
+  min-height: 100vh;
+  transition: all 0.4s ease;
+}
+
+body.dark-mode {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #f0f0f0;
+}
+
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*Responsive Section Global*/
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+/* End Global rules */
+
+/* Theme toggle */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.3rem;
+  z-index: 100;
+  color: #4a154b;
+}
+
+/* header section */
+.header {
+  text-align: center;
+  padding: 60px 0 20px;
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  background: linear-gradient(to right, #4a154b, #2ab7ca);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header p {
+  font-size: 1.2rem;
+  color: #2ab7ca;
+}
+
+body.dark-mode .header p {
+  color: #fed766;
+}
+
+/* quote-button */
+.quote-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.quote-button .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.quote-button .container .category-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.quote-button .container .category-btn.active,
+.quote-button .container .category-btn:hover {
+  background: #4a154b;
+  color: white;
+}
+
+/* quote-Output */
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+  flex-direction: column;
+}
+
+.main-content .container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  gap: 15px;
+  padding: 40px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+}
+
+body.dark-mode .main-content .container {
+  background: #1e1e2e;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.main-content .container .quote-category {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 5px 15px;
+  border-radius: 20px;
+  border: none;
+  background-color: #fed766;
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.main-content .container .quote-text {
+  font-size: 1.8rem;
+  line-height: 1.6;
+  margin: 20px 0 40px;
+  padding: 0 20px;
+  text-align: center;
+  position: relative;
+}
+.main-content .container .quote-author {
+  align-self: flex-end;
+  padding: 5px 10px;
+  color: #2ab7ca;
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.main-content .container .actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.main-content .container .actions .action-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #4a154b;
+  font-size: 1.1rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-content .container .actions .action-btn:hover {
+  transform: translateY(-3px);
+  background: #4a154b;
+  color: white;
+  border-color: #4a154b;
+}
+
+.generate-btn {
+  background: #4a154b;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 20px rgba(74, 21, 75, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.generate-btn:hover {
+  background: #2ab7ca;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 25px rgba(42, 183, 202, 0.4);
+}
+
+/* favorite quotes section */
+.favorites-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 800px;
+  margin: 40px auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode .favorites-panel {
+  background: #1e1e2e;
+}
+
+.favorites-panel .container {
+  width: 100%;
+}
+
+.favorites-header {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #4a154b;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+body.dark-mode .favorites-header {
+  color: #fed766;
+}
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.favorite-item {
+  padding: 15px;
+  background: rgba(74, 21, 75, 0.05);
+  border-radius: 8px;
+  border-left: 4px solid #2ab7ca;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+body.dark-mode .favorite-item {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.favorite-item .text {
+  flex: 1;
+}
+
+.favorite-item .author {
+  font-style: italic;
+  color: #2ab7ca;
+  margin-top: 5px;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #ff6b6b;
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin-left: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  color: #2ab7ca;
+  font-size: 0.9rem;
+}
+
+/* Animation classes */
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pulse {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 2.5rem;
+  }
+
+  .main-content .container .quote-text {
+    font-size: 1.5rem;
+    padding: 0 15px;
+  }
+
+  .main-content .container .quote-text::before {
+    left: -15px;
+    top: -30px;
+    font-size: 4rem;
+  }
+}
